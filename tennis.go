@@ -15,13 +15,14 @@ var m = map[int]string{
 // where p1 is the server's points and p2 is the receiver's points.
 func score(p1, p2 int) string {
 	if p1 >= 3 && p2 >= 3 {
-		if p1 == 4 {
+		switch p1 - p2 {
+		case 1:
 			return "Ad-In"
-		}
-		if p2 == 4 {
+		case -1:
 			return "Ad-Out"
+		default:
+			return "deuce"
 		}
-		return "deuce"
 	}
 
 	if p1 == p2 {
