@@ -13,5 +13,5 @@ func score(p1, p2 int) string {
 		return fmt.Sprintf("%s-%s", m[p1], m[p2])
 	}
 
-	return "love-all"
+	return fmt.Sprintf("%s-all", m[p1])
 }
