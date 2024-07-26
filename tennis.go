@@ -6,6 +6,7 @@ import "fmt"
 var m = map[int]string{
 	0: "love",
 	1: "15",
+	2: "30",
 }
 
 func score(p1, p2 int) string {
