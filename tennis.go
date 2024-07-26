@@ -3,7 +3,7 @@ package tennis
 import "fmt"
 
 // array of tennis scores
-var m = [4]string{"love", "15", "30", "40"}
+var scores = [4]string{"love", "15", "30", "40"}
 
 // score returns a scoring referred to the tennis point system
 // [https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html]
@@ -21,8 +21,8 @@ func score(p1, p2 int) string {
 	}
 
 	if p1 == p2 {
-		return fmt.Sprintf("%s-all", m[p1])
+		return fmt.Sprintf("%s-all", scores[p1])
 	}
 
-	return fmt.Sprintf("%s-%s", m[p1], m[p2])
+	return fmt.Sprintf("%s-%s", scores[p1], scores[p2])
 }
