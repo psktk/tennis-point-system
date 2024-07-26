@@ -18,15 +18,15 @@ func score(p1, p2 int) string {
 		return "deuce"
 	}
 
-	if p1 != p2 {
-		if p1 == 4 && p2 == 3 {
-			return "Ad-In"
-		}
-		if p1 == 3 && p2 == 4 {
-			return "Ad-Out"
-		}
-		return fmt.Sprintf("%s-%s", m[p1], m[p2])
+	if p1 == p2 {
+		return fmt.Sprintf("%s-all", m[p1])
 	}
 
-	return fmt.Sprintf("%s-all", m[p1])
+	if p1 == 4 && p2 == 3 {
+		return "Ad-In"
+	}
+	if p1 == 3 && p2 == 4 {
+		return "Ad-Out"
+	}
+	return fmt.Sprintf("%s-%s", m[p1], m[p2])
 }
