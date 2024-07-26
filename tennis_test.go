@@ -27,7 +27,7 @@ func TestScore(t *testing.T) {
 		{p1: 0, p2: 3, score: "love-40"},
 		{p1: 1, p2: 3, score: "15-40"},
 		{p1: 2, p2: 3, score: "30-40"},
-		{p1: 3, p2: 3, score: "deuce"},
+		{p1: 3, p2: 3, score: "Deuce"},
 		{p1: 4, p2: 3, score: "Ad-In"},
 		{p1: 3, p2: 4, score: "Ad-Out"},
 	} {
