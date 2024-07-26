@@ -15,8 +15,10 @@ func score(p1, p2 int) string {
 			return "Ad-In"
 		case -1:
 			return "Ad-Out"
-		default:
+		case 0:
 			return "deuce"
+		default:
+			return "wrong points"
 		}
 	}
 
