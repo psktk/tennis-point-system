@@ -9,7 +9,7 @@ import (
 
 func TestScore(t *testing.T) {
 	for _, tc := range []struct {
-		p1, p2 int
+		p1, p2 uint8
 		score  string
 	}{
 		{p1: 0, p2: 0, score: "love-all"},
