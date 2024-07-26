@@ -2,13 +2,8 @@ package tennis
 
 import "fmt"
 
-// map of tennis score system
-var m = map[int]string{
-	0: "love",
-	1: "15",
-	2: "30",
-	3: "40",
-}
+// array of tennis scores
+var m = [4]string{"love", "15", "30", "40"}
 
 // score returns a scoring referred to the tennis point system
 // [https://www.usta.com/en/home/improve/tips-and-instruction/national/tennis-scoring-rules.html]
