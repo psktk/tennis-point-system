@@ -1,21 +1,23 @@
 package tennis
 
 import (
+	"fmt"
 	"testing"
 
 	"github.com/stretchr/testify/assert"
 )
 
 func TestScore(t *testing.T) {
-	t.Run("when score is 0-0 should return love-all", func(t *testing.T) {
-		assert.Equal(t, "love-all", score(0, 0))
-	})
-
-	t.Run("when score is 1-0 should return 15-love", func(t *testing.T) {
-		assert.Equal(t, "15-love", score(1, 0))
-	})
-
-	t.Run("when score is 0-1 should return love-15", func(t *testing.T) {
-		assert.Equal(t, "love-15", score(0, 1))
-	})
+	for _, tc := range []struct {
+		p1, p2 int
+		score  string
+	}{
+		{p1: 0, p2: 0, score: "love-all"},
+		{p1: 1, p2: 0, score: "15-love"},
+		{p1: 0, p2: 1, score: "love-15"},
+	} {
+		t.Run(fmt.Sprintf("when score is %d-%d should return %s", tc.p1, tc.p2, tc.score), func(t *testing.T) {
+			assert.Equal(t, tc.score, score(tc.p1, tc.p2))
+		})
+	}
 }
