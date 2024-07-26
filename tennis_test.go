@@ -28,6 +28,7 @@ func TestScore(t *testing.T) {
 		{p1: 1, p2: 3, score: "15-40"},
 		{p1: 2, p2: 3, score: "30-40"},
 		{p1: 3, p2: 3, score: "deuce"},
+		{p1: 4, p2: 3, score: "Ad-In"},
 	} {
 		t.Run(fmt.Sprintf("when score is %d-%d should return %s", tc.p1, tc.p2, tc.score), func(t *testing.T) {
 			assert.Equal(t, tc.score, score(tc.p1, tc.p2))
