@@ -1,4 +1,4 @@
-const scores = ['love', '15']
+const scores = ['love', '15', '30']
 
 function score(p1, p2) {
   s1 = scores[p1]
