@@ -17,6 +17,7 @@ describe('Tennis functions', () => {
     { p1: 0, p2: 3, score: 'love-40' },
     { p1: 1, p2: 3, score: '15-40' },
     { p1: 2, p2: 3, score: '30-40' },
+    { p1: 3, p2: 3, score: 'deuce' },
   ].forEach((tc) => {
     it(`should return ${tc.score} when point ${tc.p1}-${tc.p2}`, () => {
       expect(score(tc.p1, tc.p2)).toBe(tc.score)
