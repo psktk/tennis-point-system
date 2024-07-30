@@ -7,11 +7,7 @@ function score(p1, p2) {
 function scoreBeforeDeuce(p1, p2) {
   s1 = scores[p1]
   s2 = scores[p2]
-
-  if (p1 == p2) {
-    return `${s1}-all`
-  }
-  return `${s1}-${s2}`
+  return p1 == p2 ? `${s1}-all` : `${s1}-${s2}`
 }
 
 function scoreAfterDeuce(p1, p2) {
