@@ -1,11 +1,7 @@
 const scores = ['love', '15', '30', '40']
 
 function score(p1, p2) {
-  if (p1 >= 3 && p2 >= 3) {
-    return scoreAfterDeuce(p1, p2)
-  }
-
-  return scoreBeforeDeuce(p1, p2)
+  return p1 >= 3 && p2 >= 3 ? scoreAfterDeuce(p1, p2) : scoreBeforeDeuce(p1, p2)
 }
 
 function scoreBeforeDeuce(p1, p2) {
