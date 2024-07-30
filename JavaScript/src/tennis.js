@@ -15,15 +15,7 @@ function score(p1, p2) {
 }
 
 function scoreAfterDeuce(p1, p2) {
-  if (p1 - p2 == 0) {
-    return 'deuce'
-  }
-  if (p1 - p2 == 1) {
-    return 'ad-in'
-  }
-  if (p1 - p2 == -1) {
-    return 'ad-out'
-  }
+  return ['ad-out', 'deuce', 'ad-in'][p1 - p2 + 1]
 }
 
 module.exports = score
