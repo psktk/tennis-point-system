@@ -6,11 +6,11 @@ const score = (p1, p2) => {
   }
 
   const [s1, s2] = [scores[p1], scores[p2]]
-  return p1 == p2 ? `${s1}-all` : `${s1}-${s2}`
+  return p1 === p2 ? `${s1}-all` : `${s1}-${s2}`
 }
 
 const scoreAfterDeuce = (p1, p2) => {
-  if (p1 == p2) {
+  if (p1 === p2) {
     return 'deuce'
   }
   return p1 > p2 ? 'ad-in' : 'ad-out'
