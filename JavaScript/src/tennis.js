@@ -12,6 +12,9 @@ function score(p1, p2) {
     }
     return `${scoreMap.get(p1)}-all`
   }
+  if (p1 == 4 && p2 == 3) {
+    return 'ad-in'
+  }
   return `${scoreMap.get(p1)}-${scoreMap.get(p2)}`
 }
 
