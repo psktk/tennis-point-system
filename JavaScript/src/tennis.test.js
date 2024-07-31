@@ -12,4 +12,8 @@ describe('Tennis functions', () => {
   it(`should score love-15 when point 0-1`, () => {
     expect(score(0, 1)).toBe('love-15')
   })
+
+  it(`should score 15-all when point 1-1`, () => {
+    expect(score(1, 1)).toBe('15-all')
+  })
 })
