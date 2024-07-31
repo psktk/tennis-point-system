@@ -4,11 +4,8 @@ let scoreMap = new Map([
 ])
 
 function score(p1, p2) {
-  if (p1 == 0 && p2 == 0) {
-    return 'love-all'
-  }
-  if (p1 == 1 && p2 == 1) {
-    return '15-all'
+  if (p1 == p2) {
+    return `${scoreMap.get(p1)}-all`
   }
   return `${scoreMap.get(p1)}-${scoreMap.get(p2)}`
 }
