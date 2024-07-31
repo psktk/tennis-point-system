@@ -1,19 +1,14 @@
 const score = require('./tennis')
 
 describe('Tennis functions', () => {
-  it(`should score love-all when point 0-0`, () => {
-    expect(score(0, 0)).toBe('love-all')
-  })
-
-  it(`should score 15-love when point 1-0`, () => {
-    expect(score(1, 0)).toBe('15-love')
-  })
-
-  it(`should score love-15 when point 0-1`, () => {
-    expect(score(0, 1)).toBe('love-15')
-  })
-
-  it(`should score 15-all when point 1-1`, () => {
-    expect(score(1, 1)).toBe('15-all')
+  ;[
+    { p1: 0, p2: 0, expected: 'love-all' },
+    { p1: 1, p2: 0, expected: '15-love' },
+    { p1: 0, p2: 1, expected: 'love-15' },
+    { p1: 1, p2: 1, expected: '15-all' },
+  ].forEach(({ p1, p2, expected }) => {
+    it(`should score ${expected} when point ${p1}-${p2}`, () => {
+      expect(score(p1, p2)).toBe(expected)
+    })
   })
 })
