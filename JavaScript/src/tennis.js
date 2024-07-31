@@ -6,15 +6,17 @@ let scoreMap = new Map([
 ])
 
 function score(p1, p2) {
+  const [s1, s2] = [scoreMap.get(p1), scoreMap.get(p2)]
+
   if (p1 >= 3 && p2 >= 3) {
     return scoreAfterDeuce(p1, p2)
   }
 
   if (p1 == p2) {
-    return `${scoreMap.get(p1)}-all`
+    return `${s1}-all`
   }
 
-  return `${scoreMap.get(p1)}-${scoreMap.get(p2)}`
+  return `${s1}-${s2}`
 }
 
 function scoreAfterDeuce(p1, p2) {
