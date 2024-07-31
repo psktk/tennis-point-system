@@ -1,12 +1,7 @@
-let scoreMap = new Map([
-  [0, 'love'],
-  [1, '15'],
-  [2, '30'],
-  [3, '40'],
-])
+const scores = ['love', '15', '30', '40']
 
 function score(p1, p2) {
-  const [s1, s2] = [scoreMap.get(p1), scoreMap.get(p2)]
+  const [s1, s2] = [scores[p1], scores[p2]]
 
   if (p1 >= 3 && p2 >= 3) {
     return scoreAfterDeuce(p1, p2)
