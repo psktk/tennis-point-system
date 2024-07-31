@@ -1,6 +1,7 @@
 let scoreMap = new Map([
   [0, 'love'],
   [1, '15'],
+  [2, '30'],
 ])
 
 function score(p1, p2) {
