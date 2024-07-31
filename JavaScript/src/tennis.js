@@ -7,6 +7,9 @@ let scoreMap = new Map([
 
 function score(p1, p2) {
   if (p1 == p2) {
+    if (p1 == 3) {
+      return 'deuce'
+    }
     return `${scoreMap.get(p1)}-all`
   }
   return `${scoreMap.get(p1)}-${scoreMap.get(p2)}`
