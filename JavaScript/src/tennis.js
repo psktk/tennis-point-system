@@ -10,8 +10,7 @@ const score = (p1, p2) => {
     : `${s1}-${s2}`
 }
 
-const scoreAfterDeuce = (p1, p2) => {
-  return p1 === p2 ? 'deuce' : p1 > p2 ? 'ad-in' : 'ad-out'
-}
+const scoreAfterDeuce = (p1, p2) =>
+  p1 === p2 ? 'deuce' : p1 > p2 ? 'ad-in' : 'ad-out'
 
 module.exports = score
