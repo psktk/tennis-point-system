@@ -6,6 +6,10 @@ class Player {
   getPoints() {
     return this.points
   }
+
+  setPoints(points) {
+    this.points = points
+  }
 }
 
 class Game {
@@ -36,10 +40,7 @@ class Game {
     if (p1 == p2) {
       return 'deuce'
     }
-    if (p1 > p2) {
-      return 'ad-in'
-    }
-    return 'ad-out'
+    return p1 > p2 ? 'ad-in' : 'ad-out'
   }
 }
 
