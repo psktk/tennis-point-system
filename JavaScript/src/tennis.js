@@ -1,9 +1,22 @@
-class Game {
-  constructor() {
-    this.scores = ['love', '15', '30', '40']
+class Player {
+  constructor(points) {
+    this.points = points
   }
 
-  score(p1, p2) {
+  getPoints() {
+    return this.points
+  }
+}
+
+class Game {
+  constructor(p1, p2) {
+    this.scores = ['love', '15', '30', '40']
+    this.player1 = new Player(p1)
+    this.player2 = new Player(p2)
+  }
+
+  score() {
+    const [p1, p2] = [this.player1.getPoints(), this.player2.getPoints()]
     if (p1 >= 3 && p2 >= 3) {
       return this.scoreAfterDeuce(p1, p2)
     }
