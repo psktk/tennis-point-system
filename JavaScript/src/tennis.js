@@ -37,10 +37,7 @@ class Game {
   }
 
   #scoreAfterDeuce(p1, p2) {
-    if (p1 == p2) {
-      return 'deuce'
-    }
-    return p1 > p2 ? 'ad-in' : 'ad-out'
+    return p1 == p2 ? 'deuce' : p1 > p2 ? 'ad-in' : 'ad-out'
   }
 }
 
