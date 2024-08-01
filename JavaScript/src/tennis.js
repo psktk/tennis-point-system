@@ -30,10 +30,7 @@ class Game {
     }
 
     const [s1, s2] = [this.#scores[p1], this.#scores[p2]]
-    if (p1 == p2) {
-      return `${s1}-all`
-    }
-    return `${s1}-${s2}`
+    return p1 == p2 ? `${s1}-all` : `${s1}-${s2}`
   }
 
   #scoreAfterDeuce = (p1, p2) =>
