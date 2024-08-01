@@ -1,4 +1,4 @@
-const score = require('./tennis')
+const Game = require('./tennis')
 
 describe('Tennis functions', () => {
   ;[
@@ -22,7 +22,8 @@ describe('Tennis functions', () => {
     { p1: 3, p2: 4, expected: 'ad-out' },
   ].forEach(({ p1, p2, expected }) => {
     it(`should score ${expected} when point ${p1}-${p2}`, () => {
-      expect(score(p1, p2)).toBe(expected)
+      const game = new Game()
+      expect(game.score(p1, p2)).toBe(expected)
     })
   })
 })
