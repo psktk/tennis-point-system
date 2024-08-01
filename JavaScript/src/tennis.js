@@ -36,9 +36,8 @@ class Game {
     return `${s1}-${s2}`
   }
 
-  #scoreAfterDeuce(p1, p2) {
-    return p1 == p2 ? 'deuce' : p1 > p2 ? 'ad-in' : 'ad-out'
-  }
+  #scoreAfterDeuce = (p1, p2) =>
+    p1 == p2 ? 'deuce' : p1 > p2 ? 'ad-in' : 'ad-out'
 }
 
 module.exports = Game
