@@ -23,7 +23,7 @@ describe('Tennis functions', () => {
   ].forEach(({ p1, p2, expected }) => {
     it(`should score ${expected} when point ${p1}-${p2}`, () => {
       const game = new Game(p1, p2)
-      expect(game.score()).toBe(expected)
+      expect(game.getScore()).toBe(expected)
     })
   })
 })

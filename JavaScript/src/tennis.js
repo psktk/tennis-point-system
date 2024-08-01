@@ -15,7 +15,7 @@ class Game {
     this.player2 = new Player(p2)
   }
 
-  score() {
+  getScore() {
     const [p1, p2] = [this.player1.getPoints(), this.player2.getPoints()]
     if (p1 >= 3 && p2 >= 3) {
       return this.scoreAfterDeuce(p1, p2)
