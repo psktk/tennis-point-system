@@ -18,7 +18,7 @@ class Game {
   getScore() {
     const [p1, p2] = [this.player1.getPoints(), this.player2.getPoints()]
     if (p1 >= 3 && p2 >= 3) {
-      return this.scoreAfterDeuce(p1, p2)
+      return this.#scoreAfterDeuce(p1, p2)
     }
 
     const [s1, s2] = [this.scores[p1], this.scores[p2]]
@@ -28,7 +28,7 @@ class Game {
     return `${s1}-${s2}`
   }
 
-  scoreAfterDeuce(p1, p2) {
+  #scoreAfterDeuce(p1, p2) {
     if (p1 == p2) {
       return 'deuce'
     }
