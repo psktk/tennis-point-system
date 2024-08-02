@@ -30,8 +30,8 @@ class Match {
     this.server = referee.coinToss([player1, player2])
   }
 
-  setServer(p) {
-    this.server = p
+  switchServer() {
+    this.server = [this.player1, this.player2].filter((p) => p != this.server)
   }
 
   player1WinPoint() {

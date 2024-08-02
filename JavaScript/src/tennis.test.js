@@ -31,7 +31,7 @@ describe('class Match', () => {
   test('should score correctly', () => {
     const [player1, player2] = [new Player('A'), new Player('B')]
     const match = new Match(player1, player2, new Referee())
-    match.setServer(player1)
+    match.server != player1 && match.switchServer()
     expect(match.player1WinPoint()).toBe('15-love')
     expect(match.player2WinPoint()).toBe('15-all')
     expect(match.player1WinPoint()).toBe('30-15')
@@ -46,7 +46,7 @@ describe('class Match', () => {
   test('should score correctly when server is player2', () => {
     const [player1, player2] = [new Player('A'), new Player('B')]
     const match = new Match(player1, player2, new Referee())
-    match.setServer(player2)
+    match.server != player2 && match.switchServer()
     expect(match.player2WinPoint()).toBe('15-love')
   })
 })
