@@ -27,6 +27,11 @@ class Match {
     this.player1 = player1
     this.player2 = player2
     this.referee = referee
+    this.server = null
+  }
+
+  setServer(p) {
+    this.server = p
   }
 
   player1WinPoint() {
@@ -40,7 +45,12 @@ class Match {
   }
 
   score() {
-    return this.referee.score(this.player1.points, this.player2.points)
+    const [p1, p2] =
+      this.server === this.player1
+        ? [this.player1.points, this.player2.points]
+        : [this.player2.points, this.player1.points]
+
+    return this.referee.score(p1, p2)
   }
 }
 

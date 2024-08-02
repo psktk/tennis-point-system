@@ -29,7 +29,9 @@ describe('Tennis functions', () => {
 
 describe('class Match', () => {
   test('should score correctly', () => {
-    const match = new Match(new Player('A'), new Player('B'), new Referee())
+    const [player1, player2] = [new Player('A'), new Player('B')]
+    const match = new Match(player1, player2, new Referee())
+    match.setServer(player1)
     expect(match.player1WinPoint()).toBe('15-love')
     expect(match.player2WinPoint()).toBe('15-all')
     expect(match.player1WinPoint()).toBe('30-15')
@@ -39,5 +41,12 @@ describe('class Match', () => {
     expect(match.player1WinPoint()).toBe('ad-in')
     expect(match.player2WinPoint()).toBe('deuce')
     expect(match.player2WinPoint()).toBe('ad-out')
+  })
+
+  test('should score correctly when server is player2', () => {
+    const [player1, player2] = [new Player('A'), new Player('B')]
+    const match = new Match(player1, player2, new Referee())
+    match.setServer(player2)
+    expect(match.player2WinPoint()).toBe('15-love')
   })
 })
