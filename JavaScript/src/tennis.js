@@ -22,4 +22,44 @@ function scoreAfterDeuce(p1, p2) {
   return 'ad-out'
 }
 
-module.exports = score
+class Match {
+  constructor(player1, player2, referee) {
+    this.player1 = player1
+    this.player2 = player2
+    this.referee = referee
+  }
+
+  player1WinPoint() {
+    this.player1.winPoint()
+    return this.score()
+  }
+
+  player2WinPoint() {
+    this.player2.winPoint()
+    return this.score()
+  }
+
+  score() {
+    return this.referee.score(this.player1.points, this.player2.points)
+  }
+}
+
+class Player {
+  constructor(name) {
+    this.name = name
+    this.points = 0
+    this.games = 0
+  }
+
+  winPoint() {
+    this.points++
+  }
+}
+
+class Referee {
+  score(p1, p2) {
+    return score(p1, p2)
+  }
+}
+
+module.exports = { score, Match, Player, Referee }

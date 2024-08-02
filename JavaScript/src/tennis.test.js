@@ -1,4 +1,4 @@
-const score = require('./tennis')
+const { score, Match, Player, Referee } = require('./tennis')
 
 describe('Tennis functions', () => {
   ;[
@@ -24,5 +24,20 @@ describe('Tennis functions', () => {
     it(`should score ${expected} when point ${p1}-${p2}`, () => {
       expect(score(p1, p2)).toBe(expected)
     })
+  })
+})
+
+describe('class Match', () => {
+  test('should score correctly', () => {
+    const match = new Match(new Player('A'), new Player('B'), new Referee())
+    expect(match.player1WinPoint()).toBe('15-love')
+    expect(match.player2WinPoint()).toBe('15-all')
+    expect(match.player1WinPoint()).toBe('30-15')
+    expect(match.player1WinPoint()).toBe('40-15')
+    expect(match.player2WinPoint()).toBe('40-30')
+    expect(match.player2WinPoint()).toBe('deuce')
+    expect(match.player1WinPoint()).toBe('ad-in')
+    expect(match.player2WinPoint()).toBe('deuce')
+    expect(match.player2WinPoint()).toBe('ad-out')
   })
 })
