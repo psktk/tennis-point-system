@@ -27,7 +27,7 @@ class Match {
     this.player1 = player1
     this.player2 = player2
     this.referee = referee
-    this.server = null
+    this.server = referee.coinToss([player1, player2])
   }
 
   setServer(p) {
@@ -67,6 +67,11 @@ class Player {
 }
 
 class Referee {
+  // to select first server
+  coinToss(players) {
+    return players[Math.floor(Math.random() * 2)]
+  }
+
   score(p1, p2) {
     return score(p1, p2)
   }
