@@ -1,6 +1,6 @@
 class Referee {
   constructor() {
-    this.scores = ['love', '15']
+    this.scores = ['love', '15', '30']
   }
 
   score(p1, p2) {
