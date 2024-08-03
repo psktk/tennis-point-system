@@ -31,12 +31,18 @@ class Referee {
 }
 
 class Player {
+  #points
+
   constructor() {
-    this.points = 0
+    this.#points = 0
+  }
+
+  getPoints() {
+    return this.#points
   }
 
   winPoint() {
-    this.points++
+    this.#points++
   }
 }
 
@@ -53,7 +59,10 @@ class Match {
 
   player1WinPoint() {
     this.player1.winPoint()
-    return this.referee.score(this.player1.points, this.player2.points)
+    return this.referee.score(
+      this.player1.getPoints(),
+      this.player2.getPoints()
+    )
   }
 }
 

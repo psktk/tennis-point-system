@@ -31,13 +31,13 @@ describe('class Referee', () => {
 describe('class Player', () => {
   test('constructor', () => {
     const player = new Player()
-    expect(player.points).toBe(0)
+    expect(player.getPoints()).toBe(0)
   })
 
   test('method winPoint should add 1 point', () => {
     const player = new Player()
     player.winPoint()
-    expect(player.points).toBe(1)
+    expect(player.getPoints()).toBe(1)
   })
 })
 
@@ -63,7 +63,7 @@ describe('class Match', () => {
 
   test('method player1WinPoint should add point to player1 and referee score 15-love', () => {
     const score = match.player1WinPoint()
-    expect(player1.points).toBe(1)
+    expect(player1.getPoints()).toBe(1)
     expect(score).toBe('15-love')
   })
 })
