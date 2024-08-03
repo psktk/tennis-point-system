@@ -3,17 +3,21 @@ class Referee {
     this.scores = ['love', '15', '30', '40']
   }
 
+  #scoreAfterDeuce(p1, p2) {
+    if (p1 === p2) {
+      return 'deuce'
+    }
+    if (p1 === 4) {
+      return 'ad-in'
+    }
+    if (p2 === 4) {
+      return 'ad-out'
+    }
+  }
+
   score(p1, p2) {
     if (p1 >= 3 && p2 >= 3) {
-      if (p1 === p2) {
-        return 'deuce'
-      }
-      if (p1 === 4) {
-        return 'ad-in'
-      }
-      if (p2 === 4) {
-        return 'ad-out'
-      }
+      return this.#scoreAfterDeuce(p1, p2)
     }
 
     const [s1, s2] = [this.scores[p1], this.scores[p2]]
