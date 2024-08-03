@@ -1,23 +1,15 @@
 const { Referee } = require('./tennis')
 
 describe('class Referee', () => {
-  it(`should score love-all when points 0-0`, () => {
-    const referee = new Referee()
-    expect(referee.score(0, 0)).toBe('love-all')
-  })
-
-  it(`should score 15-love when points 1-0`, () => {
-    const referee = new Referee()
-    expect(referee.score(1, 0)).toBe('15-love')
-  })
-
-  it(`should score love-15 when points 0-1`, () => {
-    const referee = new Referee()
-    expect(referee.score(0, 1)).toBe('love-15')
-  })
-
-  it(`should score 15-all when points 1-1`, () => {
-    const referee = new Referee()
-    expect(referee.score(1, 1)).toBe('15-all')
+  ;[
+    { p1: 0, p2: 0, expected: 'love-all' },
+    { p1: 1, p2: 0, expected: '15-love' },
+    { p1: 0, p2: 1, expected: 'love-15' },
+    { p1: 1, p2: 1, expected: '15-all' },
+  ].forEach(({ p1, p2, expected }) => {
+    it(`should score ${expected} when points ${p1}-${p2}`, () => {
+      const referee = new Referee()
+      expect(referee.score(p1, p2)).toBe(expected)
+    })
   })
 })
