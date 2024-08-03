@@ -1,7 +1,8 @@
-const score = require('./tennis')
+const { Referee } = require('./tennis')
 
-describe('Tennis functions', () => {
+describe('class Referee', () => {
   it(`should score correctly`, () => {
-    expect(score(0, 0)).toBe('')
+    const referee = new Referee()
+    expect(referee.score(0, 0)).toBe('')
   })
 })
