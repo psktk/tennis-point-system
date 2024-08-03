@@ -30,6 +30,12 @@ class Referee {
   }
 }
 
+class Player {
+  constructor() {
+    this.points = 0
+  }
+}
+
 class Match {
   constructor(ref) {
     this.referee = ref
@@ -40,4 +46,4 @@ class Match {
   }
 }
 
-module.exports = { Referee, Match }
+module.exports = { Referee, Player, Match }
