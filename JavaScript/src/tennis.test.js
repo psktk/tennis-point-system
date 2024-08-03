@@ -33,6 +33,12 @@ describe('class Player', () => {
     const player = new Player()
     expect(player.points).toBe(0)
   })
+
+  test('method winPoint should add 1 point', () => {
+    const player = new Player()
+    player.winPoint()
+    expect(player.points).toBe(1)
+  })
 })
 
 describe('class Match', () => {

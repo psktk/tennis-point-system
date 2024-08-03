@@ -34,6 +34,10 @@ class Player {
   constructor() {
     this.points = 0
   }
+
+  winPoint() {
+    this.points++
+  }
 }
 
 class Match {
