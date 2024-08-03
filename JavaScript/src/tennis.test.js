@@ -1,4 +1,4 @@
-const { Referee } = require('./tennis')
+const { Referee, Match } = require('./tennis')
 
 describe('class Referee', () => {
   ;[
@@ -25,5 +25,13 @@ describe('class Referee', () => {
       const referee = new Referee()
       expect(referee.score(p1, p2)).toBe(expected)
     })
+  })
+})
+
+describe('class Match', () => {
+  test('constructor', () => {
+    const ref = new Referee()
+    const match = new Match(ref)
+    match.ref = ref
   })
 })

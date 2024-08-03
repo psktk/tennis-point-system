@@ -30,4 +30,10 @@ class Referee {
   }
 }
 
-module.exports = { Referee }
+class Match {
+  constructor(ref) {
+    this.referee = ref
+  }
+}
+
+module.exports = { Referee, Match }
