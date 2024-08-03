@@ -15,4 +15,9 @@ describe('class Referee', () => {
     const referee = new Referee()
     expect(referee.score(0, 1)).toBe('love-15')
   })
+
+  it(`should score 15-all when points 1-1`, () => {
+    const referee = new Referee()
+    expect(referee.score(1, 1)).toBe('15-all')
+  })
 })
