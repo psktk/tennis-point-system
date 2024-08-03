@@ -4,6 +4,10 @@ class Referee {
   }
 
   score(p1, p2) {
+    if (p1 === 3 && p2 === 3) {
+      return 'deuce'
+    }
+
     const [s1, s2] = [this.scores[p1], this.scores[p2]]
     if (p1 === p2) {
       return `${s1}-all`
