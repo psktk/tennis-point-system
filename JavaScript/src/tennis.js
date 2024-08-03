@@ -34,6 +34,10 @@ class Match {
   constructor(ref) {
     this.referee = ref
   }
+
+  startGame() {
+    return this.referee.score(0, 0)
+  }
 }
 
 module.exports = { Referee, Match }

@@ -34,4 +34,10 @@ describe('class Match', () => {
     const match = new Match(ref)
     match.ref = ref
   })
+
+  test('method startGame: referee should declare love-all', () => {
+    const ref = new Referee()
+    const match = new Match(ref)
+    expect(match.startGame()).toBe('love-all')
+  })
 })
