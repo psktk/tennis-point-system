@@ -57,4 +57,13 @@ describe('class Match', () => {
     const match = new Match(ref)
     expect(match.startGame()).toBe('love-all')
   })
+
+  test('method player1WinPoint should add point to player1', () => {
+    const ref = new Referee()
+    const player1 = new Player()
+    const player2 = new Player()
+    const match = new Match(ref, player1, player2)
+    match.player1WinPoint()
+    expect(player1.points).toBe(1)
+  })
 })

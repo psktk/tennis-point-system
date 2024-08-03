@@ -50,6 +50,10 @@ class Match {
   startGame() {
     return this.referee.score(0, 0)
   }
+
+  player1WinPoint() {
+    this.player1.winPoint()
+  }
 }
 
 module.exports = { Referee, Player, Match }
