@@ -53,6 +53,7 @@ class Match {
 
   player1WinPoint() {
     this.player1.winPoint()
+    return this.referee.score(this.player1.points, this.player2.points)
   }
 }
 
