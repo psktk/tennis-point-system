@@ -18,6 +18,7 @@ describe('class Referee', () => {
     { p1: 1, p2: 3, expected: '15-40' },
     { p1: 2, p2: 3, expected: '30-40' },
     { p1: 3, p2: 3, expected: 'deuce' },
+    { p1: 4, p2: 3, expected: 'ad-in' },
   ].forEach(({ p1, p2, expected }) => {
     it(`should score ${expected} when points ${p1}-${p2}`, () => {
       const referee = new Referee()
