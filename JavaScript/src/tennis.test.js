@@ -66,4 +66,10 @@ describe('class Match', () => {
     expect(player1.getPoints()).toBe(1)
     expect(score).toBe('15-love')
   })
+
+  test('method player2WinPoint should add point to player2 and referee score love-15', () => {
+    const score = match.player2WinPoint()
+    expect(player2.getPoints()).toBe(1)
+    expect(score).toBe('love-15')
+  })
 })
