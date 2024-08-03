@@ -44,8 +44,12 @@ describe('class Player', () => {
 describe('class Match', () => {
   test('constructor', () => {
     const ref = new Referee()
-    const match = new Match(ref)
+    const player1 = new Player()
+    const player2 = new Player()
+    const match = new Match(ref, player1, player2)
     expect(match.referee).toBe(ref)
+    expect(match.player1).toBe(player1)
+    expect(match.player2).toBe(player2)
   })
 
   test('method startGame: referee should declare love-all', () => {

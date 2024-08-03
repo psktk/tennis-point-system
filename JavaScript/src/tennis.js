@@ -41,8 +41,10 @@ class Player {
 }
 
 class Match {
-  constructor(ref) {
+  constructor(ref, player1, player2) {
     this.referee = ref
+    this.player1 = player1
+    this.player2 = player2
   }
 
   startGame() {
