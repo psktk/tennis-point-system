@@ -42,27 +42,26 @@ describe('class Player', () => {
 })
 
 describe('class Match', () => {
+  let ref, player1, player2, match
+
+  beforeEach(() => {
+    ref = new Referee()
+    player1 = new Player()
+    player2 = new Player()
+    match = new Match(ref, player1, player2)
+  })
+
   test('constructor', () => {
-    const ref = new Referee()
-    const player1 = new Player()
-    const player2 = new Player()
-    const match = new Match(ref, player1, player2)
     expect(match.referee).toBe(ref)
     expect(match.player1).toBe(player1)
     expect(match.player2).toBe(player2)
   })
 
   test('method startGame: referee should declare love-all', () => {
-    const ref = new Referee()
-    const match = new Match(ref)
     expect(match.startGame()).toBe('love-all')
   })
 
   test('method player1WinPoint should add point to player1 and referee score 15-love', () => {
-    const ref = new Referee()
-    const player1 = new Player()
-    const player2 = new Player()
-    const match = new Match(ref, player1, player2)
     const score = match.player1WinPoint()
     expect(player1.points).toBe(1)
     expect(score).toBe('15-love')
