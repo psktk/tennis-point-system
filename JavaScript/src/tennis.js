@@ -1,16 +1,21 @@
 class Referee {
+  constructor() {
+    this.scores = ['love', '15']
+  }
+
   score(p1, p2) {
+    const [s1, s2] = [this.scores[p1], this.scores[p2]]
     if (p1 === 0 && p2 === 0) {
-      return 'love-all'
+      return `${s1}-all`
     }
     if (p1 === 1 && p2 === 0) {
-      return '15-love'
+      return `${s1}-${s2}`
     }
     if (p1 === 0 && p2 === 1) {
-      return 'love-15'
+      return `${s1}-${s2}`
     }
     if (p1 === 1 && p2 === 1) {
-      return '15-all'
+      return `${s1}-all`
     }
     return ''
   }
