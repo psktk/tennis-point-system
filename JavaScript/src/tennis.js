@@ -12,9 +12,7 @@ class Referee {
     if (p1 > p2) {
       return 'ad-in'
     }
-    if (p2 === 4) {
-      return 'ad-out'
-    }
+    return 'ad-out'
   }
 
   score(p1, p2) {
