@@ -29,6 +29,11 @@ describe('class Referee', () => {
       expect(referee.score(p1, p2)).toBe(expected)
     })
   })
+
+  test('there should not be winner when both points < 4', () => {
+    const referee = new Referee()
+    expect(referee.isThereAWinner(2, 3)).toBeFalsy()
+  })
 })
 
 describe('class Player', () => {

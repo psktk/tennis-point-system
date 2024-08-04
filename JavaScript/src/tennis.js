@@ -26,6 +26,10 @@ class Referee {
     }
     return `${s1}-${s2}`
   }
+
+  isThereAWinner(p1, p2) {
+    return false
+  }
 }
 
 class Player {
