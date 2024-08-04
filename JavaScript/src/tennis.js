@@ -28,6 +28,9 @@ class Referee {
   }
 
   isThereAWinner(p1, p2) {
+    if (p1 === 4 || p2 === 4) {
+      return true
+    }
     return false
   }
 }
