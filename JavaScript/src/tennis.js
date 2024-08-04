@@ -53,7 +53,7 @@ class Match {
     this.player2 = player2
   }
 
-  #refereeScore() {
+  getScore() {
     return this.referee.score(
       this.player1.getPoints(),
       this.player2.getPoints()
@@ -66,12 +66,10 @@ class Match {
 
   player1WinPoint() {
     this.player1.winPoint()
-    return this.#refereeScore()
   }
 
   player2WinPoint() {
     this.player2.winPoint()
-    return this.#refereeScore()
   }
 }
 

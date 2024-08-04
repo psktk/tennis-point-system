@@ -62,15 +62,15 @@ describe('class Match', () => {
   })
 
   test('method player1WinPoint should add point to player1 and referee score 15-love', () => {
-    const score = match.player1WinPoint()
+    match.player1WinPoint()
     expect(player1.getPoints()).toBe(1)
-    expect(score).toBe('15-love')
+    expect(match.getScore()).toBe('15-love')
   })
 
   test('method player2WinPoint should add point to player2 and referee score love-15', () => {
-    const score = match.player2WinPoint()
+    match.player2WinPoint()
     expect(player2.getPoints()).toBe(1)
-    expect(score).toBe('love-15')
+    expect(match.getScore()).toBe('love-15')
   })
 
   test('should score deuce when points 4-4', () => {
@@ -81,7 +81,7 @@ describe('class Match', () => {
     match.player2WinPoint()
     match.player2WinPoint()
     match.player1WinPoint()
-    const score = match.player2WinPoint()
-    expect(score).toBe('deuce')
+    match.player2WinPoint()
+    expect(match.getScore()).toBe('deuce')
   })
 })
