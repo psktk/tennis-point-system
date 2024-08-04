@@ -9,7 +9,7 @@ class Referee {
     if (p1 === p2) {
       return 'deuce'
     }
-    if (p1 === 4) {
+    if (p1 > p2) {
       return 'ad-in'
     }
     if (p2 === 4) {
