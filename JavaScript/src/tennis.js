@@ -27,7 +27,7 @@ class Referee {
     return `${s1}-${s2}`
   }
 
-  isThereAWinner(p1, p2) {
+  isThereGameWinner(p1, p2) {
     if (p1 === 4 || p2 === 4) {
       return true
     }
