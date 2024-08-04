@@ -76,6 +76,10 @@ describe('class Match', () => {
     expect(match.getScore()).toBe('love-15')
   })
 
+  test('should be no winner when point 0-0', () => {
+    expect(match.gameWinner()).toBe(null)
+  })
+
   test('should player1 win a game when point 4-2', () => {
     match.player1WinPoint()
     match.player1WinPoint()

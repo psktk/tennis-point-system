@@ -71,7 +71,10 @@ class Match {
   }
 
   gameWinner() {
-    return this.player1
+    if (this.player1.getPoints() === 4) {
+      return this.player1
+    }
+    return null
   }
 }
 
