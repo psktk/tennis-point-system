@@ -1,6 +1,11 @@
 const { Referee, Player, Match } = require('./tennis')
 
 describe('class Referee', () => {
+  let referee
+
+  beforeEach(() => {
+    referee = new Referee()
+  })
   ;[
     { p1: 0, p2: 0, expected: 'love-all' },
     { p1: 1, p2: 0, expected: '15-love' },
@@ -25,18 +30,15 @@ describe('class Referee', () => {
     { p1: 4, p2: 5, expected: 'ad-out' },
   ].forEach(({ p1, p2, expected }) => {
     it(`should score ${expected} when points ${p1}-${p2}`, () => {
-      const referee = new Referee()
       expect(referee.score(p1, p2)).toBe(expected)
     })
   })
 
   test('there should not be winner when both points < 4', () => {
-    const referee = new Referee()
     expect(referee.isThereGameWinner(2, 3)).toBeFalsy()
   })
 
   test('there should not be winner when one points = 4', () => {
-    const referee = new Referee()
     expect(referee.isThereGameWinner(2, 4)).toBeTruthy()
   })
 })
