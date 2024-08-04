@@ -72,4 +72,16 @@ describe('class Match', () => {
     expect(player2.getPoints()).toBe(1)
     expect(score).toBe('love-15')
   })
+
+  test('should score deuce when points 4-4', () => {
+    match.player1WinPoint()
+    match.player1WinPoint()
+    match.player1WinPoint()
+    match.player2WinPoint()
+    match.player2WinPoint()
+    match.player2WinPoint()
+    match.player1WinPoint()
+    const score = match.player2WinPoint()
+    expect(score).toBe('deuce')
+  })
 })
