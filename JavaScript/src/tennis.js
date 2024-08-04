@@ -69,6 +69,10 @@ class Match {
   player2WinPoint() {
     this.player2.winPoint()
   }
+
+  gameWinner() {
+    return this.player1
+  }
 }
 
 module.exports = { Referee, Player, Match }
