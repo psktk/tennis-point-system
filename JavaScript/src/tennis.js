@@ -15,6 +15,10 @@ class Score {
     this.p1 = p1
     this.p2 = p2
   }
+
+  getPoints() {
+    return [this.p1, this.p2]
+  }
 }
 
 function score(p1, p2) {

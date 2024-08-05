@@ -12,8 +12,7 @@ describe('class Score', () => {
     const p1 = new Point()
     const p2 = new Point()
     const s = new Score(p1, p2)
-    expect(s.p1).toBe(p1)
-    expect(s.p2).toBe(p2)
+    expect(s.getPoints()).toStrictEqual([p1, p2])
   })
 })
 
