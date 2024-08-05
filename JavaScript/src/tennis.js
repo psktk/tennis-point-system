@@ -10,8 +10,15 @@ class Point {
   }
 }
 
+class Score {
+  constructor(p1, p2) {
+    this.p1 = p1
+    this.p2 = p2
+  }
+}
+
 function score(p1, p2) {
   return ''
 }
 
-module.exports = { Point, score }
+module.exports = { Point, Score, score }
