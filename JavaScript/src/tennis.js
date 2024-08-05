@@ -22,6 +22,13 @@ class Score {
   getPoints() {
     return [this.#p1, this.#p2]
   }
+
+  toString() {
+    if (this.#p1.getValue() === 0 && this.#p2.getValue() === 0) {
+      return 'love-all'
+    }
+    return ''
+  }
 }
 
 function score(p1, p2) {

@@ -14,6 +14,11 @@ describe('class Score', () => {
     const s = new Score(p1, p2)
     expect(s.getPoints()).toStrictEqual([p1, p2])
   })
+
+  it('should score love-all when points 0-0', () => {
+    const s = new Score(new Point(0), new Point(0))
+    expect(s.toString()).toBe('love-all')
+  })
 })
 
 describe('Tennis functions', () => {
