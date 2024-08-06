@@ -24,10 +24,11 @@ class Score {
   }
 
   toString() {
-    if (this.#p1.getValue() === 0 && this.#p2.getValue() === 0) {
+    const [p1, p2] = [this.#p1.getValue(), this.#p2.getValue()]
+    if (p1 === 0 && p2 === 0) {
       return 'love-all'
     }
-    if (this.#p1.getValue() === 1 && this.#p2.getValue() === 0) {
+    if (p1 === 1 && p2 === 0) {
       return '15-love'
     }
     return ''
