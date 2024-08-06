@@ -15,6 +15,7 @@ class Score {
   #p2
 
   constructor(p1, p2) {
+    this.scores = ['love', '15']
     this.#p1 = p1
     this.#p2 = p2
   }
@@ -25,17 +26,18 @@ class Score {
 
   toString() {
     const [p1, p2] = [this.#p1.getValue(), this.#p2.getValue()]
+    const [s1, s2] = [this.scores[p1], this.scores[p2]]
     if (p1 === 0 && p2 === 0) {
-      return 'love-all'
+      return `${s1}-all`
     }
     if (p1 === 1 && p2 === 0) {
-      return '15-love'
+      return `${s1}-${s2}`
     }
     if (p1 === 0 && p2 === 1) {
-      return 'love-15'
+      return `${s1}-${s2}`
     }
     if (p1 === 1 && p2 === 1) {
-      return '15-all'
+      return `${s1}-all`
     }
     return ''
   }
