@@ -19,6 +19,11 @@ describe('class Score', () => {
     const s = new Score(new Point(0), new Point(0))
     expect(s.toString()).toBe('love-all')
   })
+
+  it('should score 15-love when points 1-0', () => {
+    const s = new Score(new Point(1), new Point(0))
+    expect(s.toString()).toBe('15-love')
+  })
 })
 
 describe('Tennis functions', () => {

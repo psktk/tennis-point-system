@@ -27,6 +27,9 @@ class Score {
     if (this.#p1.getValue() === 0 && this.#p2.getValue() === 0) {
       return 'love-all'
     }
+    if (this.#p1.getValue() === 1 && this.#p2.getValue() === 0) {
+      return '15-love'
+    }
     return ''
   }
 }
