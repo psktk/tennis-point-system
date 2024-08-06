@@ -34,6 +34,9 @@ class Score {
     if (p1 === 0 && p2 === 1) {
       return 'love-15'
     }
+    if (p1 === 1 && p2 === 1) {
+      return '15-all'
+    }
     return ''
   }
 }

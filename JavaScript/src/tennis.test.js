@@ -19,6 +19,7 @@ describe('class Score', () => {
     { p1: 0, p2: 0, expected: 'love-all' },
     { p1: 1, p2: 0, expected: '15-love' },
     { p1: 0, p2: 1, expected: 'love-15' },
+    { p1: 1, p2: 1, expected: '15-all' },
   ]
 
   testCases.forEach(({ p1, p2, expected }) => {
