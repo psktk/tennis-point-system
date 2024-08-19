@@ -15,7 +15,7 @@ class Score {
   #p2
 
   constructor(p1, p2) {
-    this.scores = ['love', '15']
+    this.scores = ['love', '15', '30']
     this.#p1 = p1
     this.#p2 = p2
   }
